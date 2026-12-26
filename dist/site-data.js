@@ -182,7 +182,7 @@ window.SITE_DATA = {
       year: "2026",
       type: "accepted",
       ccfRank: "A",
-      image: "assets/publications/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady_1.pdf",
+      image: "assets/publications/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady.pdf",
       imageAlt: { en: "First page of the paper", zh: "论文首页" },
       summary: {
         en: "We reveal that attention heads capture complementary visual cues whose contributions diminish during generation, leading to visual information loss and hallucinations. Building on this insight, we propose VerDA, a training-free method that adaptively reinforces head-specific visual cues while suppressing local textual bias to improve visual grounding.",
@@ -194,7 +194,7 @@ window.SITE_DATA = {
             en: "Paper",
             zh: "论文"
           },
-          url: "https://neurips.cc/virtual/2026/loc/sydney/poster/149428",
+          url: "https://openreview.net/pdf?id=q8PFA0lviK",
           icon: "link"
         },
         {

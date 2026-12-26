@@ -7,10 +7,10 @@ window.ASSET_PREVIEWS = {
       "kind": "image",
       "sha256": "b288b827870f52adf0d2d894981202078a56477651ae2f2def2c334a56d1f355"
     },
-    "assets/publications/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady_1.pdf": {
-      "preview": "assets/publications/previews/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady_1.png",
+    "assets/publications/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady.pdf": {
+      "preview": "assets/publications/previews/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady.png",
       "kind": "pdf",
-      "sha256": "fc24fa3b68ae3cd6ac97e5b3a9170f9879844190fad30961adba7e0a2fa79fdd"
+      "sha256": "26464436cb5557b894f8dd4e1e7cd0bd80533c41d6bb26b9d044a632014f4486"
     },
     "assets/publications/2025.findings-emnlp.572_1.pdf": {
       "preview": "assets/publications/previews/2025.findings-emnlp.572_1.png",
