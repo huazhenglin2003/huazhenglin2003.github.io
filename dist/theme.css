@@ -114,12 +114,7 @@ h2 { gap: 0.625rem; font-size: 1.3125rem; line-height: 1.5; letter-spacing: -0.0
 .publication-card { padding: 1.3125rem 1.4375rem; border-radius: 0.875rem; background: var(--surface); box-shadow: 0 0.25rem 0.875rem rgba(32, 56, 70, .025); transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease; }
 .publication-card.has-image { grid-template-columns: 9.6875rem minmax(0, 1fr); gap: 1.4375rem; padding-left: 1.1875rem; }
 .publication-thumbnail { width: 9.6875rem; padding: 0.3125rem; border-radius: 0.5625rem; }
-.publication-thumbnail.is-pdf { flex-direction: column; width: 100%; color: #526879; text-decoration: none; }
-.publication-thumbnail.is-pdf img { width: 100%; height: 11.875rem; max-height: none; flex-shrink: 0; object-fit: contain; }
-.pdf-thumbnail-caption { display: block; width: 100%; margin-top: 0.3125rem; padding-top: 0.3125rem; border-top: 0.0625rem solid #edf0f2; text-align: center; font-size: 0.5625rem; line-height: 1.6; }
-.publication-thumbnail.is-pdf:hover { border-color: var(--warm); }
-.publication-thumbnail.is-unavailable { min-height: 10rem; justify-content: center; }
-.publication-thumbnail.is-unavailable > svg { width: 1.875rem; height: 1.875rem; }
+.publication-thumbnail img { height: 11.875rem; }
 h3 { margin-bottom: 0.4375rem; line-height: 1.55; font-weight: 600; letter-spacing: -0.009375rem; }
 h3 a { text-decoration: none; }
 h3 a:hover { text-decoration: underline; }
@@ -224,10 +219,8 @@ h3 a:hover { text-decoration: underline; }
   .filter-button { font-size: 12.5px; padding: 5px 8.75px; }
   .section-description { font-size: 12.5px; }
   .publication-card, .publication-card.has-image { display: block; padding: 21.25px; border-radius: 15px; }
-  .publication-thumbnail { width: 100%; max-width: 325px; margin-bottom: 17.5px; }
-  .publication-thumbnail.is-pdf { width: min(225px, 100%); margin-inline: auto; }
-  .publication-thumbnail.is-pdf img { height: 287.5px; max-height: none; }
-  .publication-thumbnail img { height: 162.5px; }
+  .publication-thumbnail { width: min(225px, 100%); margin: 0 auto 17.5px; }
+  .publication-thumbnail img { height: 287.5px; }
   h3 { font-size: 17.5px; }
   .authors { font-size: 13.75px; }
   .publication-summary { font-size: 13.75px; }

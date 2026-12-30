@@ -6,36 +6,6 @@ window.ASSET_PREVIEWS = {
       "preview": "assets/previews/myphoto.jpg",
       "kind": "image",
       "sha256": "b288b827870f52adf0d2d894981202078a56477651ae2f2def2c334a56d1f355"
-    },
-    "assets/publications/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady.pdf": {
-      "preview": "assets/publications/previews/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady.png",
-      "kind": "pdf",
-      "sha256": "26464436cb5557b894f8dd4e1e7cd0bd80533c41d6bb26b9d044a632014f4486"
-    },
-    "assets/publications/2025.findings-emnlp.572_1.pdf": {
-      "preview": "assets/publications/previews/2025.findings-emnlp.572_1.png",
-      "kind": "pdf",
-      "sha256": "3fbdd85aeac336d2861c5a1a2e5ffed1816896fdf19443440dc1ab8d0e313323"
-    },
-    "assets/publications/icml2026_1.pdf": {
-      "preview": "assets/publications/previews/icml2026_1.png",
-      "kind": "pdf",
-      "sha256": "cd84f9817d4da1ba70b7a7bb4aed71cd986f91c71e269bcd7120e8ca222cd113"
-    },
-    "assets/publications/2025.acl-long.175_1.pdf": {
-      "preview": "assets/publications/previews/2025.acl-long.175_1.png",
-      "kind": "pdf",
-      "sha256": "e48b922971e558a95ee1f2a569c228898b8fdda55400e9b39faa1ab089e21326"
-    },
-    "assets/publications/2610.12048v1_1.pdf": {
-      "preview": "assets/publications/previews/2610.12048v1_1.png",
-      "kind": "pdf",
-      "sha256": "35486dcc336033f97484fd70314a2ce2f5069864a125fccdeb9f6e959d5693ac"
-    },
-    "assets/publications/2603.04981v1_1.pdf": {
-      "preview": "assets/publications/previews/2603.04981v1_1.png",
-      "kind": "pdf",
-      "sha256": "1fb0d68cc33ed8ef1cb849b19bc81cc35a64ef2d84a2a2e3ba6bee0a5549b54b"
     }
   }
 };

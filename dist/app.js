@@ -38,7 +38,7 @@
       darkTheme: 'Switch to dark theme', lightTheme: 'Switch to light theme',
       photo: 'YOUR PHOTO', updated: 'Updated',
       openPhoto: 'View larger photo', closePhoto: 'Close photo', photoTitle: 'Profile photo', photoHint: 'Esc or click outside to close',
-      emptyPublications: 'No publications in this category yet.', scholar: 'Google Scholar', firstPage: 'First page · PDF', openPdf: 'Open PDF'
+      emptyPublications: 'No publications in this category yet.', scholar: 'Google Scholar'
     },
     zh: {
       skip: '跳到正文', homepage: '学术主页', onThisPage: '目录',
@@ -51,7 +51,7 @@
       darkTheme: '切换到深色主题', lightTheme: '切换到浅色主题',
       photo: '你的照片', updated: '更新于',
       openPhoto: '点击查看大图', closePhoto: '关闭照片', photoTitle: '个人照片', photoHint: '按 Esc 或点击空白处关闭',
-      emptyPublications: '该分类下暂无论文。', scholar: '谷歌学术', firstPage: '论文首页 · PDF', openPdf: '打开 PDF'
+      emptyPublications: '该分类下暂无论文。', scholar: '谷歌学术'
     }
   };
   const t = (key) => messages[language][key] || messages.en[key] || key;
@@ -92,8 +92,7 @@
   const link = (text, url, iconName = '', action = '', context = '') => `<a href="${escapeHtml(resourceUrl(url))}"${externalAttrs(url)}${action ? ` data-pet-action="${escapeHtml(action)}"` : ''}${context ? ` data-pet-context="${escapeHtml(context)}"` : ''}>${iconName ? icon(iconName) : ''}<span>${escapeHtml(text)}</span></a>`;
   const validLinks = (items = []) => items.map((item) => ({ ...item, icon: normalizeIcon(item.icon), label: localize(item.label), url: safeUrl(item.url) })).filter((item) => item.url && item.label);
   const previewFor = (url) => safeUrl(window.ASSET_PREVIEWS?.files?.[url]?.preview, true);
-  const isPdf = (url) => /\.pdf(?:[?#]|$)/i.test(url);
-  const publicationAction = (item) => /^(paper|pdf|arxiv|论文)$/i.test(item.label) || item.icon === 'file' ? 'paper'
+  const publicationAction = (item) => /^(paper|arxiv|论文)$/i.test(item.label) || item.icon === 'file' ? 'paper'
     : item.icon === 'github' || /^(code|代码)$/i.test(item.label) ? 'code' : 'project';
   const setText = (selector, text) => {
     const element = document.querySelector(selector);
@@ -240,8 +239,7 @@
       const paperLink = links.find((item) => /^(paper|arxiv|论文)$/i.test(item.label)) || links.find((item) => item.icon === 'file') || links[0];
       const title = localize(paper.title);
       const original = safeUrl(paper.image, true);
-      const pdf = isPdf(original) ? original : '';
-      const image = previewFor(original) || (pdf ? '' : original);
+      const image = previewFor(original) || original;
       const authors = (paper.authors || []).map((value) => {
         const author = localize(value);
         const plainName = author.replace(/[\s*†‡]+$/g, '');
@@ -251,8 +249,7 @@
           : mark === '*' ? (language === 'zh' ? '通讯作者' : 'Corresponding author') : mark).join('; ');
         return name + (markers ? `<sup class="author-markers" aria-label="${escapeHtml(description)}" title="${escapeHtml(description)}">${escapeHtml(markers)}</sup>` : '');
       }).join(', ');
-      const thumbnail = pdf ? `<a class="publication-thumbnail is-pdf${image ? '' : ' is-unavailable'}" href="${escapeHtml(resourceUrl(pdf))}" target="_blank" rel="noopener noreferrer" data-pet-action="paper" data-pet-context="${escapeHtml(title)}" aria-label="${escapeHtml(t('openPdf') + ': ' + title)}">${image ? `<img src="${escapeHtml(resourceUrl(image))}" alt="${escapeHtml(localize(paper.imageAlt) || title)}" width="740" height="960" loading="${paperIndex < 6 ? 'eager' : 'lazy'}" decoding="async">` : icon('file')}<span class="pdf-thumbnail-caption">${escapeHtml(image ? t('firstPage') : t('openPdf'))} ↗</span></a>`
-        : image ? `<div class="publication-thumbnail"><img src="${escapeHtml(resourceUrl(image))}" alt="${escapeHtml(localize(paper.imageAlt) || title)}" loading="lazy" decoding="async"></div>` : '';
+      const thumbnail = image ? `<div class="publication-thumbnail"><img src="${escapeHtml(resourceUrl(image))}" alt="${escapeHtml(localize(paper.imageAlt) || title)}" loading="${paperIndex < 6 ? 'eager' : 'lazy'}" decoding="async"></div>` : '';
       const venueShort = localize(paper.venueShort) || localize(paper.year);
       const venue = localize(paper.venue);
       const summary = localize(paper.summary);
@@ -272,13 +269,6 @@
       image.addEventListener('error', () => {
         const card = image.closest('.publication-card');
         const thumbnail = image.closest('.publication-thumbnail');
-        if (thumbnail.classList.contains('is-pdf')) {
-          image.remove();
-          thumbnail.classList.add('is-unavailable');
-          thumbnail.insertAdjacentHTML('afterbegin', icon('file'));
-          thumbnail.querySelector('.pdf-thumbnail-caption').textContent = t('openPdf') + ' ↗';
-          return;
-        }
         thumbnail.remove();
         card.classList.remove('has-image');
       }, { once: true });

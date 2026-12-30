@@ -182,7 +182,7 @@ window.SITE_DATA = {
       year: "2026",
       type: "accepted",
       ccfRank: "A",
-      image: "assets/publications/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady.pdf",
+      image: "assets/publications/previews/2026_NeurIPS_VerDA_ZhenglinHua_CameraReady.png",
       imageAlt: { en: "First page of the paper", zh: "论文首页" },
       summary: {
         en: "We reveal that attention heads capture complementary visual cues whose contributions diminish during generation, leading to visual information loss and hallucinations. Building on this insight, we propose VerDA, a training-free method that adaptively reinforces head-specific visual cues while suppressing local textual bias to improve visual grounding.",
@@ -194,7 +194,7 @@ window.SITE_DATA = {
             en: "Paper",
             zh: "论文"
           },
-          url: "https://openreview.net/pdf?id=q8PFA0lviK",
+          url: "https://neurips.cc/virtual/2026/loc/sydney/poster/149428",
           icon: "link"
         },
         {
@@ -204,14 +204,6 @@ window.SITE_DATA = {
           },
           url: "https://github.com/huazhenglin2003/VerDA",
           icon: "github"
-        },
-        {
-          label: {
-            en: "PDF",
-            zh: "PDF"
-          },
-          url: "assets/publications/papers/verda-NeurIPS2026.pdf",
-          icon: "file"
         },
         {
           label: {
@@ -245,7 +237,7 @@ window.SITE_DATA = {
       year: "2025",
       type: "accepted",
       ccfRank: "B",
-      image: "assets/publications/2025.findings-emnlp.572_1.pdf",
+      image: "assets/publications/previews/2025.findings-emnlp.572_1.png",
       imageAlt: { en: "First page of the paper", zh: "论文首页" },
       summary: {
         en: "We propose SSL, a plug-and-play hallucination mitigation method that leverages sparse autoencoders to identify interpretable latent directions associated with faithfulness and hallucination. By steering internal model representations, SSL reduces hallucinations while preserving semantic consistency and inference efficiency.",
@@ -267,14 +259,6 @@ window.SITE_DATA = {
           },
           url: "https://github.com/huazhenglin2003/SSL",
           icon: "github"
-        },
-        {
-          label: {
-            en: "PDF",
-            zh: "PDF"
-          },
-          url: "assets/publications/papers/ssl-EMNLP2025findings.pdf",
-          icon: "file"
         },
         {
           label: {
@@ -308,7 +292,7 @@ window.SITE_DATA = {
       year: "2026",
       type: "accepted",
       ccfRank: "A",
-      image: "assets/publications/icml2026_1.pdf",
+      image: "assets/publications/previews/icml2026_1.png",
       imageAlt: { en: "First page of the paper", zh: "论文首页" },
       summary: {
         en: "We propose ILVAD, a training-free hallucination mitigation method that exploits inter-layer visual attention discrepancies to identify relevant visual evidence. By reinforcing visual attention and mitigating visual forgetting during generation, ILVAD improves the faithfulness of LVLM outputs.",
@@ -330,14 +314,6 @@ window.SITE_DATA = {
           },
           url: "https://github.com/ytx-ML/ILVAD",
           icon: "github"
-        },
-        {
-          label: {
-            en: "PDF",
-            zh: "PDF"
-          },
-          url: "assets/publications/papers/ilvad-ICML2026.pdf",
-          icon: "file"
         }
       ]
     },
@@ -365,7 +341,7 @@ window.SITE_DATA = {
       year: "2025",
       type: "accepted",
       ccfRank: "A",
-      image: "assets/publications/2025.acl-long.175_1.pdf",
+      image: "assets/publications/previews/2025.acl-long.175_1.png",
       imageAlt: { en: "First page of the paper", zh: "论文首页" },
       summary: {
         en: "We investigate hallucinations in LVLMs through Vision-aware Head Divergence (VHD), revealing the role of vision-sensitive attention heads in visual grounding. Based on these findings, we propose Vision-aware Head Reinforcement (VHR), a training-free method that strengthens visual attention to mitigate hallucinations efficiently.",
@@ -387,14 +363,6 @@ window.SITE_DATA = {
           },
           url: "https://github.com/jinghan1he/VHR",
           icon: "github"
-        },
-        {
-          label: {
-            en: "PDF",
-            zh: "PDF"
-          },
-          url: "assets/publications/papers/vhr-ACL2025.pdf",
-          icon: "file"
         }
       ]
     },
@@ -422,7 +390,7 @@ window.SITE_DATA = {
       year: "2026",
       type: "preprint",
       ccfRank: "None",
-      image: "assets/publications/2610.12048v1_1.pdf",
+      image: "assets/publications/previews/2610.12048v1_1.png",
       imageAlt: { en: "First page of the paper", zh: "论文首页" },
       summary: {
         en: "We propose EUA-Cal, an early uncertainty anchored calibration framework that preserves predictive and feature-level uncertainty from early training stages. By leveraging early model predictions and prototype structures, EUA-Cal mitigates overconfidence and improves calibration across diverse models and tasks.",
@@ -433,14 +401,6 @@ window.SITE_DATA = {
           label: "arXiv",
           url: "https://arxiv.org/abs/2610.12048",
           icon: "link"
-        },
-        {
-          label: {
-            en: "PDF",
-            zh: "PDF"
-          },
-          url: "assets/publications/papers/2610.12048v1.pdf",
-          icon: "file"
         }
       ]
     },
@@ -463,7 +423,7 @@ window.SITE_DATA = {
       year: "2026",
       type: "preprint",
       ccfRank: "None",
-      image: "assets/publications/2603.04981v1_1.pdf",
+      image: "assets/publications/previews/2603.04981v1_1.png",
       imageAlt: { en: "First page of the paper", zh: "论文首页" },
       summary: {
         en: "We revisit representativeness and diversity in dynamic data selection from the perspectives of dataset-level feature coverage and process-level diversity. By combining sparse autoencoder representations, rare-factor sampling, and a usage-frequency penalty, we improve the accuracy-efficiency trade-off in model training.",
@@ -474,14 +434,6 @@ window.SITE_DATA = {
           label: "arXiv",
           url: "https://arxiv.org/abs/2603.04981",
           icon: "link"
-        },
-        {
-          label: {
-            en: "PDF",
-            zh: "PDF"
-          },
-          url: "assets/publications/papers/2603.04981v1.pdf",
-          icon: "file"
         }
       ]
     },
